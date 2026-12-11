@@ -1,0 +1,9 @@
+# Core dependencies (cloud workload forecasting — WGAN-GP Transformer)
+torch>=2.0
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+
+# Optional:
+pyarrow>=14.0        # only needed for the Google Borg 2019 parquet shards (download_data.py --source google)
+madgrad              # optional alternative optimizer (train_wgangp.py --optimizer madgrad)
